@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smiley Drawing App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Smiley Drawing App</h1>
+        <p class="subtitle">Create a happy smile with HTML5 Canvas!</p>
+
+        <div class="drawing-card">
+            <canvas id="smileyCanvas" width="400" height="400"></canvas>
+
+            <div class="controls">
+                <button onclick="drawSmiley()">Draw Smiley</button>
+                <button onclick="clearCanvas()">Clear Canvas</button>
+                <button onclick="downloadSmiley()">Download</button>
+            </div>
+        </div>
+
+        <footer>Designed with ♡ using HTML5 Canvas</footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
