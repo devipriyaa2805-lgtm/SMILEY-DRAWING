@@ -1,4 +1,4 @@
-# EX.NP: 07 Smiley Drawing using HTML5 Canvas
+# EX.NO: 07 Smiley Drawing using HTML5 Canvas
 
 ## Date: 03-12-2026
 
